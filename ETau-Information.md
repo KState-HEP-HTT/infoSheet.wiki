@@ -1,25 +1,46 @@
 # A wiki to keep track of group progress, the location of files, etc.
 
-## Electron-Tau Channel
+## To-Do
+### MELA Inputs + pT(Higgs + j1 + j2)
+- [x] Train NN in VBF-enriched region on VBF & ZTT
+  - [x] Produce ROC curve of VBF vs ZTT
+  - [x] Produce ROC curve of VBF vs ggH
+  - [ ] Produce ROC curve of VBF vs QCD
 
-### Skims 
+- [ ] Train NN in > 1 jet and low dijet mass region on ggH & ZTT
+  - [ ] Investigate lack of ggH statistics
+  - [ ] Produce ROC curve of ggH vs ZTT
+  - [ ] Produce ROC curve of ggH vs QCD
+
+### MELA Inputs only
+- [x] Train NN in VBF-enriched region on VBF & ZTT
+  - [x] Produce ROC curve of VBF vs ZTT
+  - [ ] Produce ROC curve of VBF vs ggH
+  - [ ] Produce ROC curve of VBF vs QCD
+
+- [ ] Train NN in > 1 jet and low dijet mass region on ggH & ZTT
+  - [ ] Investigate lack of ggH statistics
+  - [ ] Produce ROC curve of ggH vs ZTT
+  - [ ] Produce ROC curve of ggH vs QCD
+
+## Skims 
 https://github.com/KState-HEP-HTT/ETau_Skimmer/releases/tag/v1.0
 * MC: /hdfs/store/user/tmitchel/stable_Sep18_skim
 * Data: /hdfs/store/user/tmitchel/stable_Sep18_skim
 * Embedded: /hdfs/store/user/tmitchel/embed_et_v2
 
-### SVFitted Files
+## SVFitted Files
 https://github.com/KState-HEP-HTT/SubmitSVFit/releases/tag/v1.0
 * MC: /hdfs/store/user/tmitchel/stable_Sep18_svfit
 * Data: /hdfs/store/user/tmitchel/stable_Sep18_svfit
 * Embedded: /hdfs/store/user/tmitchel/embed_et_svfit_v2
 
-### MELA'd Files
+## MELA'd Files
 https://github.com/KState-HEP-HTT/SubmitMELA/releases/tag/v1.0
 * MC: /hdfs/store/user/tmitchel/stable_Sep18_mela
 * Data: /hdfs/store/user/tmitchel/stable_Sep18_mela
 * Embedded: /hdfs/store/user/tmitchel/embed_et_mela_v2
 
-### NN-tree'd Files
+## NN-tree'd Files
 https://github.com/KState-HEP-HTT/SMHTT_Analyzers/releases/tag/v1.0
 All: /hdfs/store/user/tmitchel/etau_NN
