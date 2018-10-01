@@ -21,3 +21,4 @@ https://github.com/KState-HEP-HTT/SubmitMELA
 * Embedded: /hdfs/store/user/tmitchel/embed_et_mela_v2
 
 ### NN-tree'd Files
+All: /hdfs/store/user/tmitchel/etau_NN
