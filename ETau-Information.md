@@ -7,22 +7,32 @@
   - [x] Produce ROC curve of VBF vs ggH
   - [ ] Produce ROC curve of VBF vs QCD
 
-- [ ] Train NN in > 1 jet and low dijet mass region on ggH & ZTT
-  - [ ] Investigate lack of ggH statistics
-  - [ ] Produce ROC curve of ggH vs ZTT
+- [x] Train NN in > 1 jet and low dijet mass region on ggH & ZTT
+  - [x] Investigate lack of ggH statistics
+  - [x] Produce ROC curve of ggH vs ZTT
   - [ ] Produce ROC curve of ggH vs QCD
 
 ### MELA Inputs only
 - [x] Train NN in VBF-enriched region on VBF & ZTT
   - [x] Produce ROC curve of VBF vs ZTT
+  - [x] Produce ROC curve of VBF vs ggH
+  - [ ] Produce ROC curve of VBF vs QCD
+
+- [x] Train NN in > 1 jet and low dijet mass region on ggH & ZTT
+  - [x] Investigate lack of ggH statistics
+  - [x] Produce ROC curve of ggH vs ZTT
+  - [ ] Produce ROC curve of ggH vs QCD
+
+### Inclusive Channels
+- [ ] Train NN with all channels for VBF-enriched region
+  - [ ] Produce ROC curve of VBF vs ZTT
   - [ ] Produce ROC curve of VBF vs ggH
   - [ ] Produce ROC curve of VBF vs QCD
 
-- [ ] Train NN in > 1 jet and low dijet mass region on ggH & ZTT
-  - [ ] Investigate lack of ggH statistics
-  - [ ] Produce ROC curve of ggH vs ZTT
-  - [ ] Produce ROC curve of ggH vs QCD
-
+- [ ] Train NN with all channels for ggH-enriched region
+  - [ ] Produce ROC curve of VBF vs ZTT
+  - [ ] Produce ROC curve of VBF vs ggH
+  - [ ] Produce ROC curve of VBF vs QCD
 ## Skims 
 https://github.com/KState-HEP-HTT/ETau_Skimmer/releases/tag/v1.0
 * MC: /hdfs/store/user/tmitchel/stable_Sep18_skim
