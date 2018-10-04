@@ -3,6 +3,7 @@
 ## Skims 
 https://github.com/KState-HEP-HTT/ [will pdate soon]
 * MC,Data: /hdfs/store/user/doyeong/SMHTT_CONDOR/mutau/myskims/Sep10
+* MC(nonNNLOPS ggH): /hdfs/store/user/doyeong/SMHTT_CONDOR/mutau/myskims/Oct04/ES1_W0/
 * Embedded: 
 
 ## SVFitted Files
