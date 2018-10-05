@@ -34,23 +34,27 @@
   - [ ] Produce ROC curve of VBF vs ggH
   - [ ] Produce ROC curve of VBF vs QCD
 ## Skims 
-https://github.com/KState-HEP-HTT/ETau_Skimmer/releases/tag/v1.0
-* MC: /hdfs/store/user/tmitchel/stable_Sep18_skim
-* Data: /hdfs/store/user/tmitchel/stable_Sep18_skim
-* Embedded: /hdfs/store/user/tmitchel/embed_et_v2
+https://github.com/KState-HEP-HTT/ETau_Skimmer/releases/tag/v1.0.1
+* MC: /hdfs/store/user/tmitchel/etau_loose_Oct3_skim
+* Data: /hdfs/store/user/tmitchel/etau_loose_Oct3_skim
+* Embedded: /hdfs/store/user/tmitchel/etau_loose_Oct3_skim
 
 ## SVFitted Files
 https://github.com/KState-HEP-HTT/SubmitSVFit/releases/tag/v1.0
-* MC: /hdfs/store/user/tmitchel/stable_Sep18_svfit
-* Data: /hdfs/store/user/tmitchel/stable_Sep18_svfit
-* Embedded: /hdfs/store/user/tmitchel/embed_et_svfit_v2
+* MC: /hdfs/store/user/tmitchel/etau_loose_Oct3_svfit
+* Data: /hdfs/store/user/tmitchel/etau_loose_Oct3_svfit
+* Embedded: /hdfs/store/user/tmitchel/etau_loose_Oct3_svfit
 
 ## MELA'd Files
 https://github.com/KState-HEP-HTT/SubmitMELA/releases/tag/v1.0
-* MC: /hdfs/store/user/tmitchel/stable_Sep18_mela
-* Data: /hdfs/store/user/tmitchel/stable_Sep18_mela
-* Embedded: /hdfs/store/user/tmitchel/embed_et_mela_v2
+* MC: /hdfs/store/user/tmitchel/etau_loose_Oct3_mela
+* Data: /hdfs/store/user/tmitchel/etau_loose_Oct3_mela
+* Embedded: /hdfs/store/user/tmitchel/etau_loose_Oct3_mela
+
+## Analyzed Files
+https://github.com/KState-HEP-HTT/SMHTT_Analyzers/releases/tag/v1.1.0
+* All: /hdfs/store/user/tmitchel/etau_loose_Oct3_analyzed
 
 ## NN-tree'd Files
-https://github.com/KState-HEP-HTT/SMHTT_Analyzers/releases/tag/v1.0
-All: /hdfs/store/user/tmitchel/etau_NN
+https://github.com/KState-HEP-HTT/NNClassifiers/releases/tag/v1.1.0
+* All: /hdfs/store/user/tmitchel/etau_NN
