@@ -4,7 +4,8 @@
 https://github.com/KState-HEP-HTT/ [will update soon]
 * MC,Data: /hdfs/store/user/doyeong/SMHTT_CONDOR/mutau/myskims/Sep10
 * MC(nonNNLOPS ggH): /hdfs/store/user/doyeong/SMHTT_CONDOR/mutau/myskims/Oct04/ES1_W0/
-* Embedded: 
+https://github.com/KState-HEP-HTT/SMHTT_skimmersANDanalyzers/releases/tag/v0.1
+* MC(nonNNLOPS ggH): /hdfs/store/user/doyeong/SMHTT_CONDOR/mutau/myskims/Oct09/ggHnonNNLOPS/Recoil2_TES1_WJ0
 
 ## SVFitted Files
 https://github.com/KState-HEP-HTT/ [will update soon]
