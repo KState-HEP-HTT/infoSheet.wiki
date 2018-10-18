@@ -41,7 +41,11 @@ This produces an executable `Analyze_et`. The executable can be used to run on a
 ```
 python automate_analysis.py -e Analyze_et -s .root -p /hdfs/store/user/<you>/melaOutputDirector -P ETau_13_-svFitOutputDirectory
 ```
-`-P` removes the prefix added by svfit and mela. The analyzer will run on all files in the directory pointed to by `-p` and store the slim trees in `Output/trees`. These trees have only important variables stored along with the weight of each event and branches like `cat_vbf` telling whether the event passed VBF selection. These trees are ready to be fed to the neural network for training or classifying.
+`-P` removes the prefix added by svfit and mela. The analyzer will run on all files in the directory pointed to by `-p` and store the slim trees in `Output/trees`. These trees have only important variables stored along with the weight of each event and branches like `cat_vbf` telling whether the event passed VBF selection. Then, use the `hadder` script to hadd all the files correctly.
+```
+bash hadder
+```
+These trees are ready to be fed to the neural network for training or classifying.
 
 ## Training a model
 The neural network code is all stored in the [NNClassifiers](https://github.com/KState-HEP-HTT/NNClassifiers/tree/totalRefactor) repository in the `totalRefactor` branch. To train the neural network, copy all of the slimmed trees to the `input_files` directory. Then a model can be trained with the following command
