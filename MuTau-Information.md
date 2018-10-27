@@ -15,7 +15,7 @@ https://github.com/KState-HEP-HTT/SMHTT_skimmersANDanalyzers/releases/tag/v0.1
 
 ## MELA'd Files
 * MC,Data,embedded: /hdfs/store/user/doyeong/MELA_mt_Oct26/
-* hadded: /hdfs/store/user/doyeong/SMHTT_CONDOR/mutau/myskims/Oct26_newiso
+* hadded: /hdfs/store/user/doyeong/SMHTT_CONDOR/mutau/myskims/Oct26/hadded/
 
 
 ## NN-tree'd Files
