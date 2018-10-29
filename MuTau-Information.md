@@ -1,11 +1,11 @@
 # A wiki to keep track of group progress, the location of files, etc.
 
 ## Skims 
-https://github.com/KState-HEP-HTT/ [will update soon]
+https://github.com/KState-HEP-HTT/SMHTT_skimmersANDanalyzers/releases/tag/v1.2
+Skimmed for QCD CR but old VL iso for tau was applied. Can be used for NN for now.
 * MC,Data,embedded: /hdfs/store/user/doyeong/SMHTT_CONDOR/mutau/myskims/Oct26/
-* MC(nonNNLOPS ggH - Don't use): /hdfs/store/user/doyeong/SMHTT_CONDOR/mutau/myskims/Oct04/ES1_W0/
-https://github.com/KState-HEP-HTT/SMHTT_skimmersANDanalyzers/releases/tag/v0.1
-* MC(nonNNLOPS ggH): /hdfs/store/user/doyeong/SMHTT_CONDOR/mutau/myskims/Oct09/ggHnonNNLOPS/Recoil2_TES1_WJ0
+Re-skimmed for QCD CR. Need to be SVFitted and MELAed. 
+* MC,Data,embedded: /hdfs/store/user/doyeong/SMHTT_CONDOR/mutau/myskims/Oct28_v2/
 
 ## SVFitted Files
 * MC(WJets): /hdfs/store/user/doyeong/SVFit_mt_Oct26/ES1_W1/
