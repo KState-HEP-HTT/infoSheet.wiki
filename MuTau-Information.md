@@ -11,7 +11,8 @@ Skimmed with all tau iso.
 
 ## MELA'd Files
 * MC,Data,embedded: /hdfs/store/user/doyeong/SMHTT_CONDOR/mutau/myskims/Nov03/MELA_mt_Nov03/
-* hadded: /hdfs/store/user/doyeong/SMHTT_CONDOR/mutau/myskims/Nov03/hadded/
+* hadded Data,embedded: /hdfs/store/user/doyeong/SMHTT_CONDOR/mutau/myskims/Nov03/hadded/
+* hadded MC: /hdfs/store/user/doyeong/SMHTT_CONDOR/mutau/myskims/Nov17_2016/hadded/
 
 ## NN-tree'd Files
 https:
